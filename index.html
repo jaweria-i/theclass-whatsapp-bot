@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Class — WhatsApp Bot</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="chat-app">
+
+  <!-- LEFT SIDEBAR -->
+  <aside class="sidebar">
+    
+    <!-- Header -->
+    <div class="sidebar-header">
+      <div class="logo">
+        <div class="logo-icon">TC</div>
+        <h1>The Class</h1>
+      </div>
+      <div class="status-badge">
+        <span class="dot"></span>
+        <span id="statusText">Online</span>
+      </div>
+    </div>
+
+    <!-- QR Section -->
+    <div class="qr-section">
+      <div class="qr-box" id="qrFrame">
+        <img id="qrImage" alt="QR Code" style="display:none;" />
+        <div class="placeholder" id="qrPlaceholder">
+          <span class="icon">📱</span>
+          <p>QR code will appear here</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Steps -->
+    <div class="steps" id="qrSteps">
+      <div class="step-item">
+        <span class="num">1</span>
+        Open WhatsApp on your phone
+      </div>
+      <div class="step-item">
+        <span class="num">2</span>
+        Settings → Linked Devices → Link a Device
+      </div>
+      <div class="step-item">
+        <span class="num">3</span>
+        Scan the QR code
+      </div>
+    </div>
+
+    <!-- Ready Badge -->
+    <div class="ready-badge" id="readyBadge">
+      <span class="check">✓</span>
+      <div class="text">
+        <strong>Connected</strong>
+        <span>Bot is ready to respond</span>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats">
+      <div class="stat-item">
+        <span class="label">Total Messages</span>
+        <span class="value" id="entryCount">0</span>
+      </div>
+      <div class="stat-item">
+        <span class="label">Status</span>
+        <span class="value online" id="statusBadge">● Online</span>
+      </div>
+    </div>
+
+  </aside>
+
+  <!-- RIGHT CHAT AREA -->
+  <main class="chat-area">
+
+    <!-- Chat Header -->
+    <div class="chat-header">
+      <div class="avatar">TC</div>
+      <div class="info">
+        <span class="name">Bot Activity</span>
+        <span class="sub" id="rollcallHint">Real-time conversation log</span>
+      </div>
+    </div>
+
+    <!-- Messages -->
+    <div class="messages-container" id="registerBody">
+      <div class="empty-state" id="registerEmpty">
+        <span class="icon">💬</span>
+        <h3>No messages yet</h3>
+        <p>Messages will appear here in real-time</p>
+      </div>
+    </div>
+
+  </main>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

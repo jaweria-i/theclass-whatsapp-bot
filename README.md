@@ -1,6 +1,6 @@
-The Class — WhatsApp AI Bot + Control Room Dashboard
+**The Class — WhatsApp AI Bot + Control Room Dashboard**
 
-An AI-powered WhatsApp chatbot for theclass.pk, accompanied by a live monitoring dashboard that displays QR login status and maintains a real-time conversation register.
+An **AI-powered WhatsApp chatbot** for theclass.pk, accompanied by a live monitoring dashboard that displays QR login status and maintains a real-time conversation register.
 
 Features
 

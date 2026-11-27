@@ -1,51 +1,55 @@
-# The Class — WhatsApp AI Bot + Control Room Dashboard
+The Class — WhatsApp AI Bot + Control Room Dashboard
 
-AI-powered WhatsApp chatbot for **theclass.pk**, saath mein ek live monitoring
-dashboard jo QR login aur conversation register dikhata hai.
+An AI-powered WhatsApp chatbot for theclass.pk, accompanied by a live monitoring dashboard that displays QR login status and maintains a real-time conversation register.
 
-## Isme kya hai
-- `index.js` — backend: WhatsApp connection (whatsapp-web.js), AI replies (Google Gemini, free), aur dashboard server
-- `public/` — frontend dashboard (HTML/CSS/JS), navy + gold "ledger register" theme
-- Koi Facebook/Meta developer account nahi chahiye — sirf phone se QR scan karna hai
+Features
 
-## Setup (VS Code terminal mein)
+index.js — Backend handling WhatsApp connectivity (whatsapp-web.js), AI-powered replies using Google Gemini (free tier), and the dashboard server.
 
-```bash
+public/ — Frontend dashboard built with HTML, CSS, and JavaScript, featuring a navy-and-gold "Ledger Register" theme.
+
+No Facebook or Meta Developer account required — simply scan a QR code using your phone to connect WhatsApp.
+
+Setup (Using the VS Code Terminal)
+
+Install the project dependencies:
+
 npm install
-```
 
-`.env.example` ko copy kar ke `.env` banayein aur apni free Gemini key daalein
-(https://aistudio.google.com/apikey se milti hai):
+Copy .env.example to .env and add your free Gemini API key, which you can obtain from Google AI Studio:
 
-```bash
 cp .env.example .env
-```
 
-Bot chalayein:
+Start the bot:
 
-```bash
 npm start
-```
 
-Terminal mein likha aayega: `Dashboard chal raha hai: http://localhost:3000`
+The terminal will display:
 
-## QR scan karna
+Dashboard running at: http://localhost:3000
 
-1. Browser mein `http://localhost:3000` kholein
-2. Wahan QR code dikhega (terminal ki bajaye ab dashboard pe)
-3. Phone mein WhatsApp → Settings → Linked Devices → Link a Device → scan karein
-4. Status "Online" ho jayega aur har naya message live register mein aata rahega
+Connecting WhatsApp via QR Code
 
-## Customize karna
+Open http://localhost:3000 in your browser.
 
-- `index.js` mein `SYSTEM_INFO` variable ke andar The Class ki asal fees,
-  courses, admission process waghera likh dein — bot usi hisaab se jawab
-  dega. Jitni zyada sahi info dein ge, jawab utne accurate honge.
-- Colors change karne ke liye `public/style.css` ke top wale `:root` variables
-  badal dein.
+The WhatsApp QR code will appear directly on the dashboard instead of the terminal.
 
-## Deploy (24/7 online rakhne ke liye)
+On your phone, open WhatsApp → Settings → Linked Devices → Link a Device.
 
-Local machine band hone par bot bhi ruk jayega. Hamesha online rakhne ke
-liye ise kisi server (Railway, Render, ya VPS) par deploy karna hoga —
-jab chahein main uska step-by-step process bhi bana dun ga.
+Scan the QR code displayed on the dashboard.
+
+Once connected, the status will change to Online, and every new incoming message will automatically appear in the live conversation register.
+
+Customization
+
+Business Information: Update the SYSTEM_INFO variable in index.js with The Class's actual fee structure, courses, admission requirements, and other relevant information. The more accurate and comprehensive the information, the more reliable the chatbot's responses will be.
+
+Dashboard Colors: Customize the appearance by editing the CSS variables at the top of public/style.css.
+
+Deployment (24/7 Availability)
+
+When running locally, the bot will stop working once your computer is switched off or the application is closed.
+
+To keep it running 24/7, deploy the project to a hosting platform or server such as Railway, Render, or a VPS.
+
+A step-by-step deployment guide can also be provided to help make the bot accessible online continuously.
